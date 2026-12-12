@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "antimobtorch",
+	"version": "${version}",
+	"name": "antimobtorch",
+	"description": "Anti Mob Torch turns standard Soul Torches and Soul Lanterns into repulsion forcefields and natural spawn protection barriers.",
+	"authors": [
+		"Ndrsbox"
+	],
+	"contact": {
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/anti-mob-torch-fabric",
+		"sources": "https://github.com/Ender3D/minecraft-mod-lightning-fast-hopper",
+		"issues": "https://github.com/Ender3D/minecraft-mod-lightning-fast-hopper/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/antimobtorch/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.ndrsbox.antimobtorch.Antimobtorch"
+		],
+		"client": [
+			"com.ndrsbox.antimobtorch.client.AntimobtorchClient"
+		]
+	},
+	"mixins": [
+		"antimobtorch.mixins.json",
+		{
+			"config": "antimobtorch.client.mixins.json",
+			"environment": "client"
+		}
+	],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
